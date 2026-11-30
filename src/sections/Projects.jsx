@@ -1,5 +1,5 @@
 
-export default function Porjects(){
+export function Projects(){
 
 
   return <section>

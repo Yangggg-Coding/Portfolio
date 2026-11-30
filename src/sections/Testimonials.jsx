@@ -1,5 +1,5 @@
 
-export default function Testimonial(){
+export function Testimonial(){
 
   return  <section>
     

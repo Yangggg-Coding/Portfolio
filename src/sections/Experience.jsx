@@ -1,6 +1,6 @@
 
 
-export default function Experience(){
+export function Experience(){
 
   return <section>
   
