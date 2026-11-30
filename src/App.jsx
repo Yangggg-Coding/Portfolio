@@ -6,7 +6,7 @@ import { Experience } from "@/sections/Experience";
 import { Testimonial } from "@/sections/Testimonials";
 import { Contact } from "@/sections/Contact";
 
-export default function App() {
+export function App() {
   return (
     <div className="min-h-screen overflow-x-hidden">
       <Navbar />

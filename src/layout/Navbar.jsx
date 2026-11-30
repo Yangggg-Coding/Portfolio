@@ -15,7 +15,9 @@ export function Navbar() {
         <div>
           <div>
             {navLinks.map((link) => {
-              <a>{link.label}</a>;
+              <div key={link.id}>
+                <a>{link.label}</a>;
+              </div>;
             })}
           </div>
         </div>
