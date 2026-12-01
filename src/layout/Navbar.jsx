@@ -1,4 +1,6 @@
 import { Button } from "@/components/Button";
+import { Menu, X } from "lucide-react";
+import { useState } from "react";
 const navLinks = [
   { href: "#about", label: "About" },
   { href: "#project", label: "Projects" },
@@ -7,6 +9,7 @@ const navLinks = [
 ];
 
 export function Navbar() {
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   return (
     <header className="sticky top-0 right-0 b bg-transparent py-5">
       <nav className="container mx-auto px-6 flex items-center justify-between">
@@ -31,13 +34,33 @@ export function Navbar() {
         </div>
         <div className="hidden md:block">
           <Button size="sm">Contact Me</Button>
-        </div>
-
+        </div>{" "}
         {/* Mobile view */}
-        <button className="md:hidden p-2 text-foreground">
-            
+        <button
+          className="md:hidden p-2 text-foreground cursor-pointer"
+          onClick={() => setIsMobileMenuOpen((prev) => !prev)}
+        >
+          {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
       </nav>
+
+      {/* show if its true */}
+      {isMobileMenuOpen && (
+        <div className="md:hidden glass-strong  animate-fade-in">
+          <div className="container mx-auto px-6 py-6 flex flex-col gap-4">
+            {navLinks.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                className="text-lg text-muted-foreground hover:text-foreground py-2"
+              >
+                {link.label}
+              </a>
+            ))}
+            <Button size="sm">Contact Me</Button>
+          </div>
+        </div>
+      )}
     </header>
   );
 }
