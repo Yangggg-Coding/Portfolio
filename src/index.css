@@ -46,6 +46,13 @@
     text-shadow: 0 0 30px
       color-mix(in srgb, var(--color-primary), 50% transparent);
   }
+  .glass-border {
+    box-shadow:
+      0,
+      0,
+      20px color-mix(in srgb, var(--color-primary), 5% transparent),
+      inset 0 0 20px color-mix(in srgb, var(--color-primary), 5% transparent);
+  }
 }
 
 @layer utilities {
@@ -71,6 +78,15 @@
       filter: blur (0);
     }
   }
+  @keyframes float {
+    0%,
+    100% {
+      tranform: translateY(0);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
 
   @keyframes show-drift {
     0%,
@@ -88,6 +104,9 @@
     }
   }
 
+  .animate-float {
+    animation: float 4s ease-in-out infinite;
+  }
   .animate-fade-in {
     animation: fade-in 0.5s ease-out both;
   }

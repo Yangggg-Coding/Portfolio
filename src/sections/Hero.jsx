@@ -1,5 +1,11 @@
 import { Button } from "@/components/Button";
 import { ArrowRight, Download } from "lucide-react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faFacebook,
+  faGithub,
+  faLinkedin,
+} from "@fortawesome/free-brands-svg-icons";
 const particlePositions = Array.from({ length: 30 }, (_, index) => ({
   left: `${(index * 37 + 11) % 100}%`,
   top: `${(index * 61 + 7) % 100}%`,
@@ -85,17 +91,54 @@ export function Hero() {
               <div>
                 <span>Follow: </span>
                 {[
-                  { icon: "Github", href: "#" },
-                  { icon: "Facebook", href: "#" },
-                  { icon: "LinkIn", href: "#" },
+                  {
+                    name: "GitHub",
+                    icon: faGithub,
+                    href: "https://github.com/Yangggg-Coding",
+                  },
+                  { name: "Facebook", icon: faFacebook, href: "#" },
+                  { name: "LinkedIn", icon: faLinkedin, href: "#" },
                 ].map((social) => (
-                  <a key={social.id} href={social.href}>
-                    {<social.icon />}
+                  <a
+                    key={social.name}
+                    href={social.href}
+                    aria-label={social.name}
+                    target={social.href !== "#" ? "_blank" : undefined}
+                    rel={
+                      social.href !== "#" ? "noopener noreferrer" : undefined
+                    }
+                    className="p-2 rounded-full glass hover:bg-primary/10 hover:text-primary transition-all duration-300"
+                  >
+                    <FontAwesomeIcon icon={social.icon} className="w-5 h-5" />
                   </a>
                 ))}
               </div>
             </div>
             {/* right */}
+            <div className="relative animate-fade-in animation-delay-300">
+              <div className="relative max-w-md mx-auto">
+                <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-primary/30 via-transparent to-primary/10 blue-2x1 animate-pulse" />
+                <div className="relative glass rounded-3xl p-2 glass-border">
+                  <img
+                    src="pfp.jpg"
+                    alt="pfp pic"
+                    className="w-full aspect-[4/5] object-cover rounded-2xl"
+                  />
+
+                  {/* floating badge */}
+                  <div className="absolute -top-4 -right-4 glass rounded-full px-4 py-3 animate-float">
+                    <div className="flex items-center gap-3">
+                      <div className="w-3 h-3 bg-green-500 rounded-full animate-pulse" />
+                      <span>Availble for work</span>
+                    </div>
+                  </div>
+                  {/* stats badge */}
+                  <div>
+                    
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
