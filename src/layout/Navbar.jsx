@@ -1,3 +1,4 @@
+import { Button } from "@/components/Button";
 const navLinks = [
   { href: "#about", label: "About" },
   { href: "#project", label: "Projects" },
@@ -7,20 +8,35 @@ const navLinks = [
 
 export function Navbar() {
   return (
-    <header>
-      <nav>
-        <a href="">
-          PM<span>.</span>
+    <header className="sticky top-0 right-0 b bg-transparent py-5">
+      <nav className="container mx-auto px-6 flex items-center justify-between">
+        <a
+          href="#"
+          className="text-xl font-semibold tracking-tight hover:text-primary "
+        >
+          PM<span className="text-primary">.</span>
         </a>
-        <div>
-          <div>
-            {navLinks.map((link) => {
-              <div key={link.id}>
-                <a>{link.label}</a>;
-              </div>;
-            })}
+        <div className=" hidden md:flex  items-center gap-1">
+          <div className="glass rounded-full px-2 py-1 flex items-center gap-1">
+            {navLinks.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                className="px-4 py-2 text-sm text-muted-foreground hover:text-foreground rounded-full hover:bg-surface"
+              >
+                {link.label}
+              </a>
+            ))}
           </div>
         </div>
+        <div className="hidden md:block">
+          <Button size="sm">Contact Me</Button>
+        </div>
+
+        {/* Mobile view */}
+        <button className="md:hidden p-2 text-foreground">
+            
+        </button>
       </nav>
     </header>
   );
