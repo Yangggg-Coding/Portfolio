@@ -1,5 +1,5 @@
 import { Button } from "@/components/Button";
-import { ArrowRight, Download } from "lucide-react";
+import { ArrowRight, ChevronDown, Download } from "lucide-react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faFacebook,
@@ -13,10 +13,20 @@ const particlePositions = Array.from({ length: 30 }, (_, index) => ({
   animationDelay: `${(index % 6) * 0.5}s`,
 }));
 
+const skills = [
+  "Vs Code",
+  "Html",
+  "Css",
+  "Javascript",
+  "React",
+  "Tailwind CSS",
+  "Git",
+];
+
 export function Hero() {
   return (
     <>
-      <section className="relative min-h-screen  flex items-center overflow-hidden">
+      <section className="relative min-h-screen flex items-center overflow-hidden">
         <div className="absolute inset-0">
           <img
             src="hero-bg.png"
@@ -40,8 +50,9 @@ export function Hero() {
             ))}
           </div>
         </div>
+
         <div className="container mx-auto px-6 pt-32 pb-20 relative z-10">
-          <div className="grid lg:grid-clos-2 gap-12 items-center">
+          <div className="grid lg:grid-clos-2 gap-12 items-center grid-cols-2">
             {/* Left */}
             <div className="space-y-8">
               <div className="animate-fade-in">
@@ -132,14 +143,46 @@ export function Hero() {
                       <span>Availble for work</span>
                     </div>
                   </div>
-                  {/* stats badge */}
-                  <div>
-                    
-                  </div>
                 </div>
               </div>
             </div>
           </div>
+
+          {/* skills */}
+          <div className="mt-20 animate-fade-in animation-delay-500">
+            {/* <p className="text-sm text-muted-foreground mb-6 text-center">
+                Technologies I work with
+              </p> */}
+            <div className="relative overflow-hidden">
+              <div className="flex w-max animate-marquee">
+                {Array.from({ length: 4 }, (_, copyIndex) => (
+                  <div
+                    key={copyIndex}
+                    className="flex shrink-0"
+                    aria-hidden={copyIndex > 0}
+                  >
+                    {skills.map((skill) => (
+                      <div key={skill} className="shrink-0 px-8 py-4">
+                        <span className="text-xl font-semibold text-muted-foreground/50 hover:text-muted-foreground transition-colors">
+                          {skill}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-fade-in animation-delay-800">
+          <a
+            href="#about"
+            className="flex flex-col items-center gap-2 text-muted-foreground"
+          >
+            <span className="text-xs uppercase tracking-wider">Scroll</span>
+            <ChevronDown className="w-6 h-6 animate-bounce" />
+          </a>
         </div>
       </section>
     </>
