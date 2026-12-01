@@ -1,6 +1,7 @@
 import { Button } from "@/components/Button";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
+
 const navLinks = [
   { href: "#about", label: "About" },
   { href: "#project", label: "Projects" },
@@ -10,8 +11,9 @@ const navLinks = [
 
 export function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
   return (
-    <header className="sticky top-0 right-0 b bg-transparent py-5">
+    <header className="fixed inset-x-0 top-0 w-full bg-transparent py-5 z-50">
       <nav className="container mx-auto px-6 flex items-center justify-between">
         <a
           href="#"
@@ -19,7 +21,7 @@ export function Navbar() {
         >
           PM<span className="text-primary">.</span>
         </a>
-        <div className=" hidden md:flex  items-center gap-1">
+        <div className="hidden md:flex  items-center gap-1">
           <div className="glass rounded-full px-2 py-1 flex items-center gap-1">
             {navLinks.map((link) => (
               <a
