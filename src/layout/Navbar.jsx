@@ -15,8 +15,9 @@ export function Navbar() {
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.screenY > 50);
+      setIsScrolled(window.scrollY > 50);
     };
+    handleScroll();
     window.addEventListener("scroll", handleScroll);
 
     return () => window.removeEventListener("scroll", handleScroll);
@@ -24,7 +25,9 @@ export function Navbar() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 w-full transition-all duration-500${isScrolled ? "glass-strong" : "bg-transparent py-5"}  z-50`}
+      className={`fixed inset-x-0 top-0 z-50 w-full py-5 transition-all duration-300 ${
+        isScrolled ? "glass-strong" : "bg-transparent"
+      }`}
     >
       <nav className="container mx-auto px-6 flex items-center justify-between">
         <a

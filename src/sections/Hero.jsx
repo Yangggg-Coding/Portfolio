@@ -51,8 +51,8 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="container mx-auto px-6 pt-32 pb-20 relative z-10">
-          <div className="grid lg:grid-clos-2 gap-12 items-center grid-cols-2">
+        <div className="container relative z-10 mx-auto px-5 pt-28 pb-20 sm:px-6 sm:pt-32">
+          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-12">
             {/* Left */}
             <div className="space-y-8">
               <div className="animate-fade-in">
@@ -63,7 +63,7 @@ export function Hero() {
               </div>
 
               <div className="space-y-4">
-                <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight animate-fade-in animation-delay-200">
+                <h1 className="text-4xl font-bold leading-tight animate-fade-in animation-delay-200 sm:text-5xl md:text-6xl lg:text-7xl">
                   Building{" "}
                   <span className="text-primary glow-text">Modern</span>
                   <br />
@@ -127,7 +127,7 @@ export function Hero() {
             </div>
             {/* right */}
             <div className="relative animate-fade-in animation-delay-300">
-              <div className="relative max-w-md mx-auto">
+              <div className="relative mx-auto max-w-sm lg:max-w-md">
                 <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-primary/30 via-transparent to-primary/10 blue-2x1 animate-pulse" />
                 <div className="relative glass rounded-3xl p-2 glass-border">
                   <img
@@ -149,7 +149,7 @@ export function Hero() {
           </div>
 
           {/* skills */}
-          <div className="mt-20 animate-fade-in animation-delay-500">
+          <div className="mt-14 animate-fade-in animation-delay-500 sm:mt-20">
             {/* <p className="text-sm text-muted-foreground mb-6 text-center">
                 Technologies I work with
               </p> */}
@@ -163,7 +163,7 @@ export function Hero() {
                   >
                     {skills.map((skill) => (
                       <div key={skill} className="shrink-0 px-8 py-4">
-                        <span className="text-xl font-semibold text-muted-foreground/50 hover:text-muted-foreground transition-colors">
+                        <span className="text-lg font-semibold text-muted-foreground/50 transition-colors hover:text-muted-foreground sm:text-xl">
                           {skill}
                         </span>
                       </div>
