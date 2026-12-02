@@ -10,7 +10,7 @@ const projects = [
     image: "",
     tags: ["React", " Javascript", "Html", "Css"],
     link: "https://yangggg-coding.github.io/Tech-Storee/",
-    github: "#",
+    github: "https://github.com/Yangggg-Coding/Tech-Storee",
   },
 ];
 export function Projects() {
@@ -55,12 +55,14 @@ export function Projects() {
                 <div className="absolute inset-0 flex items-center justify-center gap-4 opacity-0 hover:opacity-100 transition-opacity duration-300">
                   <a
                     href={project.link}
+                    target="_blank"
                     className="p-3 rounded-full glass hover:bg-primary hover:text-primary-foreground transition-all"
                   >
                     <ArrowRight className="w-5 h-5" />
                   </a>
                   <a
                     href={project.github}
+                    target="_blank"
                     className="p-3 rounded-full glass hover:bg-primary hover:text-primary-foreground transition-all"
                   >
                     <FontAwesomeIcon icon={faGithub} className="w-5 h-5" />
