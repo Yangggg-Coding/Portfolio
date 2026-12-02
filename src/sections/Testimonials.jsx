@@ -3,16 +3,22 @@ import { useState } from "react";
 const testimonials = [
   {
     qoute:
-      "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Cupiditate iusto, quis eius optio magnam dolorum molestiae harum velit id exercitationem beatae quaerat dicta accusantium sed in repellendus ipsum maiores molestias.",
-    author: "Unknown",
-    role: "Leader",
+      "Any fool can write code that a computer can understand. Good programmers write code that humans can understand.",
+    author: "Martin Fowler",
+    role: "Software Engineer & Author",
+    avatar: "pfp.jpg",
+  },
+  {
+    qoute: "Premature optimization is the root of all evil.",
+    author: "Donald Knuth",
+    role: "Computer Scientist",
     avatar: "pfp.jpg",
   },
   {
     qoute:
-      "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Cupiditate iusto, quis eius optio magnam dolorum molestiae harum velit id exercitationem beatae quaerat dicta accusantium sed in repellendus ipsum maiores molestias.",
-    author: "Unknown",
-    role: "Unknown",
+      "I'm not a great programmer; I'm just a good programmer with great habits.",
+    author: "Kent Beck",
+    role: "Software Engineer & Author",
     avatar: "pfp.jpg",
   },
 ];
@@ -78,7 +84,7 @@ export function Testimonial() {
           <div className="flex items-center justify-center gap-4 mt-8">
             <button
               className="p-3 rounded-full glass hover:bg:-primary/10 hover:text-primary transition-all cursor-pointer "
-              onClick={()=> previous()}
+              onClick={() => previous()}
             >
               <ChevronLeft />
             </button>

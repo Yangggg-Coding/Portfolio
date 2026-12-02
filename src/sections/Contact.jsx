@@ -104,10 +104,12 @@ export function Contact() {
             </span>
           </h2>
           <p className="text-muted-foreground animate-fade-in animation-delay-300">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi
-            suscipit, incidunt soluta autem unde dicta facilis perspiciatis
-            tenetur, doloribus minus nihil quam veniam ipsa ut eligendi iure
-            veritatis. Optio, eos.
+            I'm always open to new opportunities, collaborations, and
+            connections. Currently seeking a Frontend Developer Internship or
+            Junior Frontend position where I can apply my skills, gain
+            real-world experience, and continue growing as a developer. Have a
+            project or opportunity in mind? Feel free to reach out. I'd love to
+            hear from you!
           </p>
         </div>
 

@@ -26,6 +26,10 @@ const skills = [
 ];
 
 export function Hero() {
+  
+  function contact() {
+    document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
+  }
   return (
     <>
       <section className="relative min-h-screen flex items-center overflow-hidden">
@@ -83,7 +87,7 @@ export function Hero() {
               </div>
 
               <div className="flex flex-wrap items-center gap-4 animate-fade-in animation-delay-400">
-                <Button size="lg">
+                <Button className="contact" size="lg" onClick={() => contact()}>
                   Contact Me <ArrowRight className="w-5 h-5" />
                 </Button>
 
