@@ -19,6 +19,8 @@ const skills = [
   "Css",
   "Javascript",
   "React",
+  "Sql",
+  "Oracle",
   "Tailwind CSS",
   "Git",
 ];

@@ -7,11 +7,16 @@ const navLinks = [
   { href: "#projects", label: "Projects" },
   { href: "#experiences", label: "Experiences" },
   { href: "#testimonials", label: "Testimonials" },
+
 ];
 
 export function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+
+  const scrollToContact = () => {
+    document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
+  };
 
   useEffect(() => {
     const handleScroll = () => {
@@ -34,7 +39,7 @@ export function Navbar() {
           href="#"
           className="text-xl font-semibold tracking-tight hover:text-primary "
         >
-          PM<span className="text-primary">.</span>
+          Yang<span className="text-primary">.</span>
         </a>
         <div className="hidden md:flex  items-center gap-1">
           <div className="glass rounded-full px-2 py-1 flex items-center gap-1">
@@ -50,7 +55,9 @@ export function Navbar() {
           </div>
         </div>
         <div className="hidden md:block">
-          <Button size="sm">Contact Me</Button>
+          <Button size="sm" onClick={scrollToContact}>
+            Contact Me
+          </Button>
         </div>{" "}
         {/* Mobile view */}
         <button
@@ -75,7 +82,13 @@ export function Navbar() {
                 {link.label}
               </a>
             ))}
-            <Button onClick={() => setIsMobileMenuOpen(false)} size="sm">
+            <Button
+              onClick={() => {
+                setIsMobileMenuOpen(false);
+                scrollToContact();
+              }}
+              size="sm"
+            >
               Contact Me
             </Button>
           </div>

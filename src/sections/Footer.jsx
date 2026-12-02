@@ -18,7 +18,7 @@ export function Footer() {
           className="w-fit text-xl font-semibold tracking-tight hover:text-primary"
           aria-label="Back to top"
         >
-          PM<span className="text-primary">.</span>
+          Yang<span className="text-primary">.</span>
         </a>
 
         <nav aria-label="Footer navigation">
