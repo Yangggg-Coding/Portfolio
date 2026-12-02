@@ -32,7 +32,7 @@ export function Hero() {
             src="hero-bg.png"
             className="w-full h-full object-cover opacity-80"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-background/20 via-background/80 to-background" />
+          <div className="absolute inset-0 bg-linear-to-b from-background/20 via-background/80 to-background" />
 
           <div className="absolute inset-0 overflow-hidden pointer-events-none">
             {particlePositions.map((position, index) => (
@@ -128,12 +128,12 @@ export function Hero() {
             {/* right */}
             <div className="relative animate-fade-in animation-delay-300">
               <div className="relative mx-auto max-w-sm lg:max-w-md">
-                <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-primary/30 via-transparent to-primary/10 blue-2x1 animate-pulse" />
+                <div className="absolute inset-0 rounded-3xl bg-linear-to-br from-primary/30 via-transparent to-primary/10 blue-2x1 animate-pulse" />
                 <div className="relative glass rounded-3xl p-2 glass-border">
                   <img
                     src="pfp.jpg"
                     alt="pfp pic"
-                    className="w-full aspect-[4/5] object-cover rounded-2xl"
+                    className="w-full aspect-4/5 object-cover rounded-2xl"
                   />
 
                   {/* floating badge */}

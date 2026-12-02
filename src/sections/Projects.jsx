@@ -1,8 +1,35 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faGithub } from "@fortawesome/free-brands-svg-icons";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 
 const projects = [
+  {
+    title: "Tech Store",
+    description:
+      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem rerum quasi in sint repellat nesciunt maxime earum impedit iusto? Fuga eligendi perferendis rerum ducimus illo corporis, debitis dignissimos facilis velit.",
+    image: "",
+    tags: ["React", " Javascript", "Html", "Css"],
+    link: "https://yangggg-coding.github.io/Tech-Storee/",
+    github: "https://github.com/Yangggg-Coding/Tech-Storee",
+  },
+  {
+    title: "Tech Store",
+    description:
+      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem rerum quasi in sint repellat nesciunt maxime earum impedit iusto? Fuga eligendi perferendis rerum ducimus illo corporis, debitis dignissimos facilis velit.",
+    image: "",
+    tags: ["React", " Javascript", "Html", "Css"],
+    link: "https://yangggg-coding.github.io/Tech-Storee/",
+    github: "https://github.com/Yangggg-Coding/Tech-Storee",
+  },
+  {
+    title: "Tech Store",
+    description:
+      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem rerum quasi in sint repellat nesciunt maxime earum impedit iusto? Fuga eligendi perferendis rerum ducimus illo corporis, debitis dignissimos facilis velit.",
+    image: "",
+    tags: ["React", " Javascript", "Html", "Css"],
+    link: "https://yangggg-coding.github.io/Tech-Storee/",
+    github: "https://github.com/Yangggg-Coding/Tech-Storee",
+  },
   {
     title: "Tech Store",
     description:
@@ -83,7 +110,7 @@ export function Projects() {
                 <div className="flex flex-wrap gap-2">
                   {project.tags.map((tag) => (
                     <div key={tag}>
-                      <span className="px-4 py-1.5 rounded-full bg-surface text-xs font-medium border border-border/50 text-muted-foreground hover:border-primary/50">
+                      <span className="px-4 py-1.5 rounded-full bg-surface text-xs font-medium border border-border/50 text-muted-foreground hover:border-primary/50 hover:text-primary transition-all duration-300">
                         {tag}
                       </span>{" "}
                     </div>
@@ -92,6 +119,19 @@ export function Projects() {
               </div>
             </div>
           ))}
+        </div>
+        <div className="flex justify-center items-center mt-8">
+          <button
+            type="button"
+            disabled
+            aria-label="Download CV (not available yet)"
+            title="Add your CV file to enable downloads"
+            className="inline-flex items-center gap-2 rounded-full border border-primary/40 bg-background/30 px-8 py-4 text-lg font-medium text-foreground/70 backdrop-blur transition-colors hover:border-primary/70 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary disabled:cursor-not-allowed disabled:opacity-70"
+          >
+            <span className="flex items-center gap-2">
+              View all Projects <ArrowUpRight className="w-5 h-5" />
+            </span>
+          </button>
         </div>
       </div>
     </section>
