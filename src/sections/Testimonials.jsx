@@ -1,4 +1,5 @@
 import { ChevronLeft, ChevronRight, Quote } from "lucide-react";
+import { useState } from "react";
 const testimonials = [
   {
     qoute:
@@ -16,6 +17,14 @@ const testimonials = [
   },
 ];
 export function Testimonial() {
+  const [active, setAtive] = useState(0);
+
+  const next = () => {
+    setAtive((prev) => (prev + 1) % testimonials.length);
+  };
+  const previous = () => {
+    setAtive((prev) => (prev - 1 + testimonials.length) % testimonials.length);
+  };
   return (
     <section id="testimonials" className="py-32 relative overflow-hidden">
       <div className="absolute top-1/2 left-1/4 w-96 h-96 bg-primary/5 rounded-full blur-3xl -translate-y-1/2" />{" "}
@@ -44,20 +53,22 @@ export function Testimonial() {
                 <Quote className="w-6 h-6 text-primary-foreground" />
               </div>
               <blockquote className="text-xl md:text-2xl font-medium leading-relaxed mb-8 pt-4">
-                "{testimonials[0].qoute}"
+                "{testimonials[active].qoute}"
               </blockquote>
 
               <div className=" flex items-center gap-4">
                 <img
-                  src={testimonials[0].avatar}
+                  src={testimonials[active].avatar}
                   className="w-20 h-20 rounded-full object-cover ring-2 ring-primary/20"
-                  alt={testimonials[0].author}
+                  alt={testimonials[active].author}
                 />
 
                 <div className="flex items-center gap-4">
-                  <div className="font-semibold">{testimonials[0].author}</div>
+                  <div className="font-semibold">
+                    {testimonials[active].author}
+                  </div>
                   <div className="text-sm text-muted-foreground">
-                    {testimonials[0].role}
+                    {testimonials[active].role}
                   </div>{" "}
                 </div>
               </div>
@@ -65,19 +76,26 @@ export function Testimonial() {
           </div>
 
           <div className="flex items-center justify-center gap-4 mt-8">
-            <button className="p-3 rounded-full glass hover:bg:-primary/10 hover:text-primary transition-all cursor-pointer">
+            <button
+              className="p-3 rounded-full glass hover:bg:-primary/10 hover:text-primary transition-all cursor-pointer "
+              onClick={()=> previous()}
+            >
               <ChevronLeft />
             </button>
 
             <div className="flex gap-2">
               {testimonials.map((_, idx) => (
                 <button
-                  className={`w-2 h-2 transition-all rounded-full duration-300 ${idx === 0 ? "w-8 bg-primary" : "bg-muted-foreground/30 hover:bg-muted-foreground/50"}`}
+                  onClick={() => setAtive(idx)}
+                  className={`w-2 h-2 transition-all rounded-full duration-300 ${idx === active ? "w-8 bg-primary" : "bg-muted-foreground/30 hover:bg-muted-foreground/50"}`}
                 />
               ))}
             </div>
 
-            <button className="p-3 rounded-full glass hover:bg:-primary/10 hover:text-primary transition-all cursor-pointer">
+            <button
+              className="p-3 rounded-full glass hover:bg:-primary/10 hover:text-primary transition-all cursor-pointer"
+              onClick={() => next()}
+            >
               <ChevronRight />
             </button>
           </div>

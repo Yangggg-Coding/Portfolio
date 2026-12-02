@@ -66,7 +66,7 @@ export function Experience() {
           <div className="space-y-12">
             {experiences.map((exp, idx) => (
               <div
-                key={exp.id}
+                key={idx}
                 className="relative grid md:grid-cols-2 gap-8 animate-fade-in"
                 style={{
                   animationDelay: `${(idx + 1) * 100}ms`,
