@@ -55,10 +55,11 @@ export function Projects() {
             </span>
           </h2>
           <p className="text-muted-foreground animate-fade-in animation-delay-200">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit.
-            Perspiciatis obcaecati aperiam dolorum culpa libero molestiae,
-            doloribus assumenda, molestias inventore possimus commodi quod
-            fugiat labore. Itaque aut vitae alias veritatis? Iure!
+            I'm passionate about building projects that turn ideas into
+            practical solutions. Through my personal projects, I explore new
+            technologies, practice my coding skills, and gain hands-on
+            experience in creating functional, responsive, and user-friendly web
+            applications.
           </p>
         </div>
 
@@ -128,7 +129,10 @@ export function Projects() {
             title="Add your CV file to enable downloads"
             className="inline-flex items-center gap-2 rounded-full border border-primary/40 bg-background/30 px-8 py-4 text-lg font-medium text-foreground/70 backdrop-blur transition-colors hover:border-primary/70 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary disabled:cursor-not-allowed disabled:opacity-70"
           >
-            <span className="flex items-center gap-2">
+            <span
+              href="https://github.com/Yangggg-Coding"
+              className="flex items-center gap-2"
+            >
               View all Projects <ArrowUpRight className="w-5 h-5" />
             </span>
           </button>

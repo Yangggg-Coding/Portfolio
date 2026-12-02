@@ -117,30 +117,31 @@ export function About() {
             </h2>{" "}
             <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                Perferendis eveniet similique asperiores maxime illo. Cumque et
-                totam veritatis commodi. Fuga alias maxime omnis aspernatur vel,
-                necessitatibus asperiores nesciunt ratione commodi!
+                I'm currently a third-year Software Development student at
+                Norton University, where I'm building a strong foundation in
+                programming, software development, and problem-solving while
+                continuously improving my technical skills.
               </p>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                Perferendis eveniet similique asperiores maxime illo. Cumque et
-                totam veritatis commodi. Fuga alias maxime omnis aspernatur vel,
-                necessitatibus asperiores nesciunt ratione commodi!
+                I'm passionate about frontend development and enjoy creating
+                modern, responsive, and user-friendly websites using HTML, CSS,
+                JavaScript, React, Sql, Oracle. I love turning ideas into
+                functional and visually appealing web experiences.
               </p>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                Perferendis eveniet similique asperiores maxime illo. Cumque et
-                totam veritatis commodi. Fuga alias maxime omnis aspernatur vel,
-                necessitatibus asperiores nesciunt ratione commodi!
+                I'm always eager to learn new technologies, explore different
+                approaches to solving problems, and challenge myself through
+                personal projects. I believe every project is an opportunity to
+                grow, improve, and become a better developer.
               </p>
             </div>
             <div className="glass rounded-2xl p-6 grow-border animamte-fade-in">
               <p className="text-lg font-medium italic text-foreground">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                Architecto eos, minus provident earum numquam explicabo corporis
-                amet impedit, alias voluptatum rem itaque corrupti consequatur
-                necessitatibus voluptates, porro adipisci vero magni!
+                I'm a detail-oriented and self-motivated person who enjoys
+                learning through hands-on experience. I value consistency,
+                creativity, and continuous improvement, and I'm always looking
+                for opportunities to grow as a developer and contribute to
+                meaningful projects.
               </p>
             </div>
           </div>
@@ -159,7 +160,9 @@ export function About() {
                   <item.icon className="w-6 h-6 text-primary" />
                 </div>
                 <h3 className="text-lg font-semibold mb-2">{item.title}</h3>
-                <p className="text-sm text-muted-foreground">{item.description}</p>
+                <p className="text-sm text-muted-foreground">
+                  {item.description}
+                </p>
               </div>
             ))}
           </div>

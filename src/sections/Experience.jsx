@@ -4,35 +4,17 @@ const experiences = [
     role: "Student",
     company: "Norton University.",
     description:
-      " Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, incidunt modi similique distinctio dignissimos aperiam facilis.",
+      " Gained practical experience through academic assignments and team projects, working with programming languages, databases, and software development concepts. Developed problem-solving, teamwork, and technical skills through hands-on coursework.",
     technology: ["C++", "C#", "Java", "Sql", "Oracle"],
     current: true,
   },
   {
-    period: "2024 - Present",
-    role: "Student",
-    company: "Norton University.",
+    period: "2025 - Present",
+    role: "Frontend Developer",
+    company: "SELF-INITIATED.",
     description:
-      " Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, incidunt modi similique distinctio dignissimos aperiam facilis.",
-    technology: ["C++", "C#", "Java", "Sql", "Oracle"],
-    current: false,
-  },
-  {
-    period: "2024 - Present",
-    role: "Student",
-    company: "Norton University.",
-    description:
-      " Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, incidunt modi similique distinctio dignissimos aperiam facilis.",
-    technology: ["C++", "C#", "Java", "Sql", "Oracle"],
-    current: false,
-  },
-  {
-    period: "2024 - Present",
-    role: "Student",
-    company: "Norton University.",
-    description:
-      " Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, incidunt modi similique distinctio dignissimos aperiam facilis.",
-    technology: ["C++", "C#", "Java", "Sql", "Oracle"],
+      "Designed and developed personal web projects using HTML, CSS, JavaScript, and React. Focused on building responsive interfaces, reusable components, and interactive user experiences while improving frontend development skills.",
+    technology: ["Html", "Css", "Javascript", "TailwindCss", "React"],
     current: false,
   },
 ];
