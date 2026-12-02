@@ -5,6 +5,7 @@ import { Navbar } from "@/layout/Navbar";
 import { Experience } from "@/sections/Experience";
 import { Testimonial } from "@/sections/Testimonials";
 import { Contact } from "@/sections/Contact";
+import { Footer } from "@/sections/Footer";
 
 export function App() {
   return (
@@ -18,6 +19,7 @@ export function App() {
         <Testimonial />
         <Contact />
       </main>
+      <Footer />
     </div>
   );
 }
