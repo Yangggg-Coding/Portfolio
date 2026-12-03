@@ -26,7 +26,6 @@ const skills = [
 ];
 
 export function Hero() {
-  
   function contact() {
     document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
   }
@@ -91,18 +90,16 @@ export function Hero() {
                   Contact Me <ArrowRight className="w-5 h-5" />
                 </Button>
 
-                <button
-                  type="button"
-                  disabled
-                  aria-label="Download CV (not available yet)"
-                  title="Add your CV file to enable downloads"
+                <a
+                  href="/Heang-Hongyang-CV.pdf"
+                  download="Heang-Hongyang-CV.pdf"
                   className="inline-flex items-center gap-2 rounded-full border border-primary/40 bg-background/30 px-8 py-4 text-lg font-medium text-foreground/70 backdrop-blur transition-colors hover:border-primary/70 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary disabled:cursor-not-allowed disabled:opacity-70"
                 >
                   <span className="flex items-center gap-2">
                     <Download className="h-5 w-5" />
                     Download CV
                   </span>
-                </button>
+                </a>
               </div>
 
               <div>
@@ -113,8 +110,16 @@ export function Hero() {
                     icon: faGithub,
                     href: "https://github.com/Yangggg-Coding",
                   },
-                  { name: "Facebook", icon: faFacebook, href: "#" },
-                  { name: "LinkedIn", icon: faLinkedin, href: "#" },
+                  {
+                    name: "Facebook",
+                    icon: faFacebook,
+                    href: "https://web.facebook.com/Zenryang",
+                  },
+                  {
+                    name: "LinkedIn",
+                    icon: faLinkedin,
+                    href: "https://www.linkedin.com/in/heang-hongyang-044808373/",
+                  },
                 ].map((social) => (
                   <a
                     key={social.name}

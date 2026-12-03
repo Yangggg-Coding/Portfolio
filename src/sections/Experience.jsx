@@ -36,10 +36,13 @@ export function Experience() {
             </span>
           </h2>
           <p className="text-muted-foreground animate-fade-in animation-delay-200">
-            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aliquid
-            sint tenetur inventore velit sapiente. Autem porro laboriosam, quia
-            ab repudiandae qui ex. Fuga earum tenetur deleniti in, blanditiis
-            neque? Aperiam.
+            Although I haven't had professional work experience yet, I've gained
+            practical development experience through university assignments,
+            team collaborations, and personal projects. I've worked with
+            technologies like HTML, CSS, JavaScript, and React, building
+            responsive websites and improving my problem-solving skills. I'm now
+            looking for an opportunity to apply what I've learned, gain
+            real-world experience, and grow as a frontend developer.
           </p>
         </div>
 
