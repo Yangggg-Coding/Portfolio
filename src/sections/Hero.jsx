@@ -5,6 +5,7 @@ import {
   faFacebook,
   faGithub,
   faLinkedin,
+  faTelegram,
 } from "@fortawesome/free-brands-svg-icons";
 const particlePositions = Array.from({ length: 30 }, (_, index) => ({
   left: `${(index * 37 + 11) % 100}%`,
@@ -119,6 +120,11 @@ export function Hero() {
                     name: "LinkedIn",
                     icon: faLinkedin,
                     href: "https://www.linkedin.com/in/heang-hongyang-044808373/",
+                  },
+                  {
+                    name: "Telegram",
+                    icon: faTelegram,
+                    href: "https://t.me/Zenryangg",
                   },
                 ].map((social) => (
                   <a
