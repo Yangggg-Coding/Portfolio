@@ -1,5 +1,5 @@
 import { ChevronLeft, ChevronRight, Quote } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 const testimonials = [
   {
     qoute: "Talk is cheap. Show me the code.",
@@ -42,6 +42,14 @@ const testimonials = [
 export function Testimonial() {
   const [active, setAtive] = useState(0);
 
+  useEffect(() => {
+    const intervalId = window.setInterval(() => {
+      setAtive((prev) => (prev + 1) % testimonials.length);
+    }, 5000);
+
+    return () => window.clearInterval(intervalId);
+  }, []);
+
   const next = () => {
     setAtive((prev) => (prev + 1) % testimonials.length);
   };
@@ -67,7 +75,6 @@ export function Testimonial() {
             </span>
           </h2>
         </div>
-
         <div className="max-w-4xl mx-auto">
           <div className="relative">
             {/* main */}
