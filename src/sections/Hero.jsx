@@ -7,6 +7,7 @@ import {
   faLinkedin,
   faTelegram,
 } from "@fortawesome/free-brands-svg-icons";
+
 const particlePositions = Array.from({ length: 30 }, (_, index) => ({
   left: `${(index * 37 + 11) % 100}%`,
   top: `${(index * 61 + 7) % 100}%`,
@@ -148,7 +149,7 @@ export function Hero() {
                 <div className="absolute inset-0 rounded-3xl bg-linear-to-br from-primary/30 via-transparent to-primary/10 blue-2x1 animate-pulse" />
                 <div className="relative glass rounded-3xl p-2 glass-border">
                   <img
-                    src="pfp.jpg"
+                    src="Face.png"
                     alt="pfp pic"
                     className="w-full aspect-4/5 object-cover rounded-2xl"
                   />

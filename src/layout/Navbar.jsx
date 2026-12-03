@@ -7,7 +7,6 @@ const navLinks = [
   { href: "#projects", label: "Projects" },
   { href: "#experiences", label: "Experiences" },
   { href: "#testimonials", label: "Testimonials" },
-
 ];
 
 export function Navbar() {
@@ -30,7 +29,7 @@ export function Navbar() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-50 w-full py-5 transition-all duration-300 ${
+      className={`fixed inset-x-0 top-0 z-50 w-full border-0 py-5 transition-all duration-500 ease-in-out ${
         isScrolled ? "glass-strong" : "bg-transparent"
       }`}
     >
