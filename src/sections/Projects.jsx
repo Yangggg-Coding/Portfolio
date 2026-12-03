@@ -123,20 +123,21 @@ export function Projects() {
           ))}
         </div>
         <div className="flex justify-center items-center mt-8">
-          <button
-            type="button"
-            disabled
-            aria-label="Download CV (not available yet)"
-            title="Add your CV file to enable downloads"
-            className="inline-flex items-center gap-2 rounded-full border border-primary/40 bg-background/30 px-8 py-4 text-lg font-medium text-foreground/70 backdrop-blur transition-colors hover:border-primary/70 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary disabled:cursor-not-allowed disabled:opacity-70"
+          <a
+            href="https://github.com/Yangggg-Coding?tab=repositories"
+            target="_blank"
           >
-            <span
-              href="https://github.com/Yangggg-Coding"
-              className="flex items-center gap-2"
+            <button
+              type="button"
+              aria-label="Download CV (not available yet)"
+              title="Add your CV file to enable downloads"
+              className="inline-flex items-center gap-2 rounded-full border border-primary/40 bg-background/30 px-8 py-4 text-lg font-medium text-foreground/70 backdrop-blur transition-colors hover:border-primary/70 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary disabled:cursor-not-allowed disabled:opacity-70"
             >
-              View all Projects <ArrowUpRight className="w-5 h-5" />
-            </span>
-          </button>
+              <span className="flex items-center gap-2">
+                View all Projects <ArrowUpRight className="w-5 h-5" />
+              </span>
+            </button>
+          </a>
         </div>
       </div>
     </section>

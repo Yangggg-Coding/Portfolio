@@ -1,6 +1,11 @@
-import { faGithub } from "@fortawesome/free-brands-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { ArrowUp, Mail } from "lucide-react";
+import { ArrowUp } from "lucide-react";
+import {
+  faFacebook,
+  faGithub,
+  faLinkedin,
+  faTelegram,
+} from "@fortawesome/free-brands-svg-icons";
 
 const footerLinks = [
   { href: "#about", label: "About" },
@@ -37,22 +42,39 @@ export function Footer() {
         </nav>
 
         <div className="flex items-center gap-4">
-          <a
-            href="mailto:hhyangg4@gmail.com"
-            aria-label="Email"
-            className="text-muted-foreground transition-colors hover:text-primary"
-          >
-            <Mail className="h-5 w-5" />
-          </a>
-          <a
-            href="https://github.com/Yangggg-Coding"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="GitHub"
-            className="text-muted-foreground transition-colors hover:text-primary"
-          >
-            <FontAwesomeIcon icon={faGithub} className="h-5 w-5" />
-          </a>
+          {[
+            {
+              name: "GitHub",
+              icon: faGithub,
+              href: "https://github.com/Yangggg-Coding",
+            },
+            {
+              name: "Facebook",
+              icon: faFacebook,
+              href: "https://web.facebook.com/Zenryang",
+            },
+            {
+              name: "LinkedIn",
+              icon: faLinkedin,
+              href: "https://www.linkedin.com/in/heang-hongyang-044808373/",
+            },
+            {
+              name: "Telegram",
+              icon: faTelegram,
+              href: "https://t.me/Zenryangg",
+            },
+          ].map((social) => (
+            <a
+              key={social.name}
+              href={social.href}
+              aria-label={social.name}
+              target={social.href !== "#" ? "_blank" : undefined}
+              rel={social.href !== "#" ? "noopener noreferrer" : undefined}
+              className="p-2 rounded-full glass hover:bg-primary/10 hover:text-primary transition-all duration-300"
+            >
+              <FontAwesomeIcon icon={social.icon} className="w-5 h-5" />
+            </a>
+          ))}
         </div>
 
         <p className="text-sm text-muted-foreground md:text-right">
