@@ -2,24 +2,41 @@ import { ChevronLeft, ChevronRight, Quote } from "lucide-react";
 import { useState } from "react";
 const testimonials = [
   {
+    qoute: "Talk is cheap. Show me the code.",
+    author: "Linus Torvalds",
+    role: "creator of Linux and Git",
+    avatar:
+      "https://imgs.search.brave.com/BSgVRMSScbkGaN7vrxXvuyvwKIrPs9LjS-EzM2r4MYE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/YnJpdGFubmljYS5j/b20vOTkvMTI0Mjk5/LTA1MC00QjRENTA5/Ri9MaW51cy1Ub3J2/YWxkcy0yMDEyLmpw/Zz93PTQwMCZoPTMw/MCZjPWNyb3A",
+  },
+  {
     qoute:
       "Any fool can write code that a computer can understand. Good programmers write code that humans can understand.",
     author: "Martin Fowler",
-    role: "Software Engineer & Author",
-    avatar: "pfp.jpg",
+    role: "software engineer and author of Refactoring",
+    avatar:
+      "https://imgs.search.brave.com/onw2FTNU2GmN8TsXbs8g9V28lgtM34BTRmXPWzvTI7s/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aHVt/Yi53aWtpbWVkaWEu/b3JnL3dpa2lwZWRp/YS9jb21tb25zL3Ro/dW1iL2UvZTIvV2Vi/eXN0aGVyXzIwMTUw/NDE0MTkzMjA4Xy1f/TWFydGluX0Zvd2xl/ci5qcGcvMjUwcHgt/V2VieXN0aGVyXzIw/MTUwNDE0MTkzMjA4/Xy1fTWFydGluX0Zv/d2xlci5qcGc_dXRt/X3NvdXJjZT1lbi53/aWtpcGVkaWEub3Jn/JnV0bV9jYW1wYWln/bj1wYXJzZXImdXRt/X2NvbnRlbnQ9dGh1/bWJuYWls",
   },
   {
     qoute: "Premature optimization is the root of all evil.",
     author: "Donald Knuth",
-    role: "Computer Scientist",
-    avatar: "pfp.jpg",
+    role: " computer scientist and author of The Art of Computer Programming",
+    avatar:
+      "https://imgs.search.brave.com/D8n2NbqJEhnP2W_a8bS9w2uR-x56XhIuZ44W0dRPPrQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9uZXJk/ZWFybGEuY29tL3N0/YXRpYy9pbWcvc3Bl/YWtlcnMvZG9uYWxk/LWtudXRoLmpwZw",
   },
   {
     qoute:
-      "I'm not a great programmer; I'm just a good programmer with great habits.",
-    author: "Kent Beck",
-    role: "Software Engineer & Author",
-    avatar: "pfp.jpg",
+      "Debugging is twice as hard as writing the code in the first place. Therefore, if you write the code as cleverly as possible, you are, by definition, not smart enough to debug it.",
+    author: "Brian Kernighan",
+    role: "computer scientist and co-author of The C Programming Language",
+    avatar:
+      "https://imgs.search.brave.com/XSAAgwfSWZqm9JRM3htFxKdy2hVOr6yyE712_tVF64c/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zbndv/cmtzY2VvLmltZ2l4/Lm5ldC9wcmkvYzcy/M2ZiZjctYmViYy00/N2Q3LWEyY2UtMDJm/YmQ2MzFjNzgzLnNp/emVkLTEwMDB4MTAw/MC5wbmc_dz0xMDAw",
+  },
+  {
+    qoute: "Simplicity is prerequisite for reliability.",
+    author: "Edsger Dijkstra",
+    role: "computer scientist and Turing Award winner",
+    avatar:
+      "https://imgs.search.brave.com/GXXlj9Kx9Q8M2ibaG6v1vhMaB5SxGBtrt0NSa3wdgLY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/am9obmRjb29rLmNv/bS9FV0QuanBn",
   },
 ];
 export function Testimonial() {

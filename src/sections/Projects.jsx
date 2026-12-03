@@ -6,40 +6,41 @@ const projects = [
   {
     title: "Tech Store",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem rerum quasi in sint repellat nesciunt maxime earum impedit iusto? Fuga eligendi perferendis rerum ducimus illo corporis, debitis dignissimos facilis velit.",
-    image: "",
-    tags: ["React", " Javascript", "Html", "Css"],
+      "Volt is a responsive tech store I built with React, JavaScript, and CSS. Visitors can search products, filter by category, sort by price or rating, and open a detail page with options, colors, and specs. The cart keeps its items after a refresh. I designed the layout in Figma, kept search and filters in the URL so any view can be shared, and deployed it on GitHub Pages. I used an AI assistant to learn and review code, and I wrote and tested the project myself.",
+    image: "tech-store.png",
+    tags: ["React", "Javascript", "Html", "Css"],
     link: "https://yangggg-coding.github.io/Tech-Storee/",
     github: "https://github.com/Yangggg-Coding/Tech-Storee",
   },
   {
-    title: "Tech Store",
+    title: "Unknown",
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem rerum quasi in sint repellat nesciunt maxime earum impedit iusto? Fuga eligendi perferendis rerum ducimus illo corporis, debitis dignissimos facilis velit.",
     image: "",
-    tags: ["React", " Javascript", "Html", "Css"],
-    link: "https://yangggg-coding.github.io/Tech-Storee/",
-    github: "https://github.com/Yangggg-Coding/Tech-Storee",
+    tags: [],
+    link: "",
+    github: "",
   },
   {
-    title: "Tech Store",
+    title: "Unknown",
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem rerum quasi in sint repellat nesciunt maxime earum impedit iusto? Fuga eligendi perferendis rerum ducimus illo corporis, debitis dignissimos facilis velit.",
     image: "",
-    tags: ["React", " Javascript", "Html", "Css"],
-    link: "https://yangggg-coding.github.io/Tech-Storee/",
-    github: "https://github.com/Yangggg-Coding/Tech-Storee",
+    tags: [],
+    link: "",
+    github: "",
   },
   {
-    title: "Tech Store",
+    title: "Unknown",
     description:
       "Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem rerum quasi in sint repellat nesciunt maxime earum impedit iusto? Fuga eligendi perferendis rerum ducimus illo corporis, debitis dignissimos facilis velit.",
     image: "",
-    tags: ["React", " Javascript", "Html", "Css"],
-    link: "https://yangggg-coding.github.io/Tech-Storee/",
-    github: "https://github.com/Yangggg-Coding/Tech-Storee",
+    tags: [],
+    link: "",
+    github: "",
   },
 ];
+
 export function Projects() {
   return (
     <section id="projects" className="py-32 relative overflow-hidden">
