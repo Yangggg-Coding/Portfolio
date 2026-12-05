@@ -22,22 +22,13 @@ const projects = [
     github: "https://github.com/Yangggg-Coding/Frontend-Movie",
   },
   {
-    title: "Unknown",
+    title: "Weatherly",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem rerum quasi in sint repellat nesciunt maxime earum impedit iusto? Fuga eligendi perferendis rerum ducimus illo corporis, debitis dignissimos facilis velit.",
-    image: "",
-    tags: [],
-    link: "",
-    github: "",
-  },
-  {
-    title: "Unknown",
-    description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem rerum quasi in sint repellat nesciunt maxime earum impedit iusto? Fuga eligendi perferendis rerum ducimus illo corporis, debitis dignissimos facilis velit.",
-    image: "",
-    tags: [],
-    link: "",
-    github: "",
+      "Weatherly is a weather forecasting web application that allows users to search for cities and explore current weather conditions and five-day forecasts. It features city autocomplete, temperature conversion, and a clean, user-friendly interface, providing an easy way to check weather information for different locations.",
+    image: "weather.png",
+    tags: ["Html", "Css", "Javascript"],
+    link: "https://yangggg-coding.github.io/Weatherly/",
+    github: "https://github.com/Yangggg-Coding/Weatherly",
   },
 ];
 
