@@ -13,13 +13,13 @@ const projects = [
     github: "https://github.com/Yangggg-Coding/Tech-Storee",
   },
   {
-    title: "Unknown",
+    title: "Frontend Movie",
     description:
-      "Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem rerum quasi in sint repellat nesciunt maxime earum impedit iusto? Fuga eligendi perferendis rerum ducimus illo corporis, debitis dignissimos facilis velit.",
-    image: "",
-    tags: [],
-    link: "",
-    github: "",
+      "A movie discovery web application built with React, featuring a clean and intuitive interface that allows users to explore movies. Developed to strengthen my frontend development skills, focusing on reusable components, responsive design, and smooth navigation.",
+    image: "movie.png",
+    tags: ["React", "JavaScript", "Css", "React Router DOM"],
+    link: "https://yangggg-coding.github.io/Frontend-Movie/",
+    github: "https://github.com/Yangggg-Coding/Frontend-Movie",
   },
   {
     title: "Unknown",
