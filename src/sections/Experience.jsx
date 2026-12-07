@@ -11,7 +11,7 @@ const experiences = [
   {
     period: "2025 - Present",
     role: "Frontend Developer",
-    company: "SELF-INITIATED.",
+    company: "Personal Projects.",
     description:
       "Designed and developed personal web projects using HTML, CSS, JavaScript, and React. Focused on building responsive interfaces, reusable components, and interactive user experiences while improving frontend development skills.",
     technology: ["Html", "Css", "Javascript", "TailwindCss", "React"],
